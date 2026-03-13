@@ -1,0 +1,20 @@
+
+p {
+    color: red;
+    font-size: 16px;
+}
+
+#p3 {          /* id selector */
+    color: blue;
+    font-size: 18px;
+} 
+
+.Green-Text {     /* class selector */
+    color: green;
+    font-size: 20px;
+}
+
+#h {               /* id selector */
+    color: purple;
+    font-size: 50px;
+}
